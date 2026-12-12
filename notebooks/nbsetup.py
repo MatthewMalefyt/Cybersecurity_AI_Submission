@@ -12,7 +12,7 @@ def find_root():
     for q in [p, *p.parents]:
         if (q / "src" / "config.py").exists():
             return q
-    raise RuntimeError("Open this notebook from inside the phish-cost folder (the one containing src/).")
+    raise RuntimeError("Open this notebook from inside the repository folder (the one containing src/).")
 
 
 def init(mode="real", nseeds=10):
