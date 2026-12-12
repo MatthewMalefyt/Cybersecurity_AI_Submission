@@ -13,5 +13,5 @@ python -m src.compress
 python -m src.stats
 python -m src.make_figures
 # optional extras (run separately):
-#   python scripts/measure_network_costs.py && python -m src.cascade   # adds the 'measured' schedule
+#   python scripts/measure_network_costs.py && python -m src.cascade --cwl1-C 0.034953   # adds the 'measured' schedule
 #   python -m src.cnn
