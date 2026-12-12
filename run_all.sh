@@ -12,5 +12,3 @@ python -m src.cross_dataset
 python -m src.compress
 python -m src.stats
 python -m src.make_figures
-# optional extras (run separately):
-
