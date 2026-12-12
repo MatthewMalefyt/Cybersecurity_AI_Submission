@@ -28,7 +28,7 @@ Costs are assumed (arbitrary units); only the tier-0 extraction time is measured
 | UCI to PhiUSIIL (tier-0 features) | F1 0.379 (0.684 within PhiUSIIL, domain-grouped split) |
 | 50-tree, depth-12 forest | F1 0.946, 90% smaller and 82% faster than the 300-tree teacher |
 
-The cascade does not outperform the best static feature subset, and distillation did not help small decision trees. See the paper for details.
+The cascade does not outperform the best static feature subset, and distillation did not help small decision trees. 
 
 ## Datasets
 
@@ -85,7 +85,6 @@ notebooks/           the seven notebooks and a small setup helper (nbsetup.py)
 results/             saved result CSVs and LaTeX tables
 figures/             figures used in the paper
 data/                downloaded datasets (not tracked)
-paper/               final paper (PDF and LaTeX source)
 ```
 
 ## Statistics
