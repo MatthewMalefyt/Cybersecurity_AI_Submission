@@ -95,10 +95,6 @@ Differences across seeds are tested with the Wilcoxon signed-rank test, and conf
 
 Costs are assumed rather than measured; the datasets are static and roughly class-balanced; the attacker is idealized and acts directly in feature space; the tier assignment is a modeling judgment; and the evasion test covers only the random-forest-based models.
 
-## License
-
-Code is released under the MIT License (see `LICENSE`).
-
 ## Citation
 
 If you use this code, please cite the accompanying paper (Malefyt, 2026) and the two datasets above.
