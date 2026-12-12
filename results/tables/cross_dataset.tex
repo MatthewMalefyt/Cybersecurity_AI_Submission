@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Tier-0-only cross-dataset results.}
+\label{tab:crossdata}
+\small
+\begin{tabular}{lrrrrrr}
+\hline
+Setting & n train & n test & F1 & Recall & FPR & AUC \\
+\hline
+train UCI -> test PhiUSIIL (Tier 0) & 5849 & 60000 & 0.379 & 0.236 & 0.008 & 0.656 \\
+PhiUSIIL -> PhiUSIIL, domain-grouped split (Tier 0) & 42034 & 17966 & 0.684 & 0.624 & 0.151 & 0.777 \\
+train PhiUSIIL -> test UCI (Tier 0) & 60000 & 5849 & 0.689 & 0.988 & 0.938 & 0.520 \\
+\hline
+\end{tabular}
+\end{table}

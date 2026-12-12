@@ -1,0 +1,13 @@
+{
+  "python": "3.14.6",
+  "sklearn": "1.9.0",
+  "pandas": "3.0.3",
+  "os": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "seeds_in_results": 10,
+  "uci_raw_rows": 11055,
+  "uci_unique_rows": 5849,
+  "uci_phishing_share": 0.5162,
+  "phiusiil_rows_after_url_dedupe": 235370,
+  "phiusiil_phishing_share": 0.4271
+}

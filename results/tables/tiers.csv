@@ -1,0 +1,4 @@
+Tier,Source,# features
+0,URL string only,9
+1,Page fetch + parsing,11
+2,"External lookup (TLS, WHOIS, DNS, rank, index)",10

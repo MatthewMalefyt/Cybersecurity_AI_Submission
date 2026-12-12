@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Compression ablation (all 30 features).}
+\label{tab:compression}
+\small
+\begin{tabular}{llrrrrr}
+\hline
+Family & Model & F1 & Recall & FPR & Size (KB) & Latency (µs) \\
+\hline
+mlp\_distilled & mlp\_(16, 8)\_distilled & 0.933 & 0.925 & 0.060 & 29.030 & 183.770 \\
+mlp\_distilled & mlp\_(8,)\_distilled & 0.928 & 0.913 & 0.058 & 22.379 & 177.170 \\
+mlp\_hard & mlp\_(16, 8)\_hard & 0.922 & 0.920 & 0.080 & 23.727 & 242.820 \\
+mlp\_hard & mlp\_(8,)\_hard & 0.917 & 0.915 & 0.086 & 14.666 & 230.450 \\
+smaller\_rf & rf\_100\_dNone & 0.945 & 0.942 & 0.054 & 6487.837 & 11510.760 \\
+smaller\_rf & rf\_10\_d6 & 0.925 & 0.910 & 0.061 & 65.634 & 1410.835 \\
+smaller\_rf & rf\_25\_d8 & 0.933 & 0.919 & 0.054 & 360.853 & 3108.425 \\
+smaller\_rf & rf\_50\_d12 & 0.946 & 0.937 & 0.046 & 1898.165 & 5910.515 \\
+smaller\_rf & rf\_5\_d4 & 0.906 & 0.877 & 0.062 & 12.946 & 882.715 \\
+teacher & rf\_300\_full & 0.945 & 0.941 & 0.054 & 19526.975 & 33752.420 \\
+tree\_distilled & tree\_d12\_distilled & 0.928 & 0.922 & 0.070 & 168.560 & 135.540 \\
+tree\_distilled & tree\_d3\_distilled & 0.909 & 0.905 & 0.093 & 2.173 & 137.590 \\
+tree\_distilled & tree\_d5\_distilled & 0.912 & 0.889 & 0.066 & 5.506 & 139.385 \\
+tree\_distilled & tree\_d8\_distilled & 0.924 & 0.916 & 0.072 & 29.313 & 145.585 \\
+tree\_hard & tree\_d12\_hard & 0.929 & 0.928 & 0.074 & 31.993 & 138.825 \\
+tree\_hard & tree\_d3\_hard & 0.911 & 0.905 & 0.089 & 2.259 & 142.270 \\
+tree\_hard & tree\_d5\_hard & 0.913 & 0.893 & 0.066 & 4.071 & 148.895 \\
+tree\_hard & tree\_d8\_hard & 0.926 & 0.926 & 0.078 & 12.181 & 146.175 \\
+\hline
+\end{tabular}
+\end{table}

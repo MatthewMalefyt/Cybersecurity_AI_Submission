@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Minimum cost within 0.01 F1 of the all-feature model, by cost schedule.}
+\label{tab:selmincost}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Method & main & mild & steep & flat \\
+\hline
+cost\_weighted\_l1 & 234 & 62 & 1,298 & 19 \\
+elastic\_net & 795 & 100 & 6946 & 16 \\
+greedy\_gain\_per\_cost & 959 & 118 & 3364 & 24 \\
+l1 & 922 & 115 & 8157 & 19 \\
+mutual\_info & 824 & 102 & 7,244 & 15 \\
+rfe & 433 & 62 & 3343 & 10 \\
+tree\_importance & 923 & 111 & 8,243 & 15 \\
+all\_features & 1,164 & 151 & 10,319 & 30 \\
+\hline
+\end{tabular}
+\end{table}

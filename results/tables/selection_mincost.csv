@@ -1,0 +1,9 @@
+Method,main,mild,steep,flat
+cost_weighted_l1,234.0,61.6,1298.0,18.9
+elastic_net,795.4,100.1,6945.9,15.7
+greedy_gain_per_cost,958.7,117.8,3364.3,24.0
+l1,921.6,115.3,8157.1,19.1
+mutual_info,824.0,102.0,7244.0,15.0
+rfe,432.9,61.9,3342.9,10.0
+tree_importance,923.0,111.0,8243.0,15.0
+all_features,1164.0,151.0,10319.0,30.0
